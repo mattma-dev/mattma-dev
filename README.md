@@ -1,4 +1,4 @@
-# Matt Ma — Lead Android engineer
+# Matt Ma — Lead Android Engineer
 
 14 years of native Android (Kotlin, Jetpack Compose, Coroutines/Flow). Most of my
 production work lives in private client repos at Thoughtworks — most recently as
